@@ -93,13 +93,14 @@ Research project investigating the robustness of machine learning models under m
 
 ---
 
-## 📊 GitHub
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=sadiahamid&show_icons=true&theme=tokyonight&hide_border=true)
+## 📊 GitHub Statistics
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sadiahamid&layout=compact&theme=tokyonight&hide_border=true)
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=sadiahamid&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sadiahamid&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+</p>
 
----
 
 ## 🤝 Let's Connect
 
