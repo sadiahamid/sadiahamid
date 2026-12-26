@@ -1,6 +1,13 @@
-# Hi, I'm Sadia Hamid 👋
+<div align="center">
 
-### MS Artificial Intelligence Student | Flutter & Python Developer | AI/ML Enthusiast
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=200&section=header&text=Sadia%20Hamid&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=MS%20AI%20Student%20%7C%20Flutter%20%26%20Python%20Developer&descAlignY=58" width="100%" alt="Sadia Hamid banner"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=6C63FF&center=true&vCenter=true&width=600&lines=Hi+%F0%9F%91%8B+I'm+Sadia+Hamid;MS+Artificial+Intelligence+Student;Flutter+%26+Python+Developer;AI%2FML+Enthusiast+%F0%9F%A4%96" alt="Typing animation"/>
+
+[![Email](https://img.shields.io/badge/Email-Contact_Me-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sadiahamid437@gmail.com)
+![Profile Views](https://komarev.com/ghpvc/?username=sadiahamid&style=for-the-badge&color=6C63FF)
+
+</div>
 
 I'm a Computer Science graduate currently pursuing a Master's in Artificial Intelligence. I enjoy building practical software applications, exploring AI technologies, and developing intelligent automation solutions.
 
@@ -14,20 +21,15 @@ I'm a Computer Science graduate currently pursuing a Master's in Artificial Inte
 
 ## 🛠️ Tech Stack
 
+<div align="center">
+
 **Programming Languages**
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+<img src="https://skillicons.dev/icons?i=python,dart,cpp,js" alt="Python, Dart, C++, JavaScript"/>
 
 **Mobile & Web Development**
 
-![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+<img src="https://skillicons.dev/icons?i=flutter,firebase,html,css,nodejs" alt="Flutter, Firebase, HTML, CSS, Node.js"/>
 
 **AI, ML & Automation**
 
@@ -39,13 +41,17 @@ I'm a Computer Science graduate currently pursuing a Master's in Artificial Inte
 
 **Tools & Platforms**
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+<img src="https://skillicons.dev/icons?i=git,github,vscode" alt="Git, GitHub, VS Code"/>
+
+</div>
 
 ---
 
 ## 🚀 Featured Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
 
 ### 📱 GoFix – Home Services App
 A Flutter-based home services application connecting customers with electricians and plumbers.
@@ -55,31 +61,51 @@ A Flutter-based home services application connecting customers with electricians
 - Google Maps integration
 - Firebase backend
 
-**Tech:** Flutter, Dart, Firebase, Google Maps API
+`Flutter` `Dart` `Firebase` `Google Maps API`
+
+</td>
+<td width="50%" valign="top">
 
 ### 📧 AI Email Automation
 An automated email reply system that uses a Python form, n8n, and Ollama to generate and send professional email responses.
 
-**Tech:** Python, Streamlit, n8n, Ollama, Qwen 2.5, SMTP
+`Python` `Streamlit` `n8n` `Ollama` `Qwen 2.5` `SMTP`
 
 [🔗 View Repository](https://github.com/sadiahamid/AI-Email-Automation-Using-n8n-Ollama)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
 ### 🎛️ LLM Sampling Analysis
 An experimental project analyzing how Temperature, Top-K, and Top-P affect LLM output.
 
-**Tech:** Python, Streamlit, Ollama, Llama 3, Qwen 2.5
+`Python` `Streamlit` `Ollama` `Llama 3` `Qwen 2.5`
 
 [🔗 View Repository](https://github.com/sadiahamid/Decoding-Parameter-and-Sampling-Analysis)
+
+</td>
+<td width="50%" valign="top">
 
 ### 🤖 MeetMate AI
 A group project developing a multi-agent meeting assistant with human-in-the-loop functionality, meeting summaries, action items, and follow-up emails.
 
-**Tech:** Python, LangGraph, Gemini, Streamlit, SQLite
+`Python` `LangGraph` `Gemini` `Streamlit` `SQLite`
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
 
 ### 📊 Customer Churn Prediction
 Research project investigating the robustness of machine learning models under missing and noisy data.
 
-**Tech:** Python, Machine Learning, Data Analysis
+`Python` `Machine Learning` `Data Analysis`
+
+</td>
+</tr>
+</table>
 
 ---
 
@@ -93,14 +119,17 @@ Research project investigating the robustness of machine learning models under m
 
 ---
 
-
 ## 📊 GitHub Statistics
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sadiahamid&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sadiahamid&layout=compact&theme=tokyonight&hide_border=true" height="165" />
-</p>
+<div align="center">
 
+<img src="https://streak-stats.demolab.com?user=sadiahamid&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sadiahamid&theme=tokyonight" width="90%" alt="GitHub profile details"/>
+
+</div>
+
+---
 
 ## 🤝 Let's Connect
 
@@ -109,3 +138,5 @@ Research project investigating the robustness of machine learning models under m
 💻 **GitHub:** [sadiahamid](https://github.com/sadiahamid)
 
 ⭐ Thanks for visiting my profile!
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" width="100%" alt="Footer wave"/>
